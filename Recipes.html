@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yum-Me Meal Planner</title>
+
+    <link rel="stylesheet" href="./recipes.css">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h1>Yum Me</h1>
+            <span>Recipes</span>
+        </div>
+        <nav>
+            <a href="./Recipes.html" class="nav-link active">Home</a>
+            <a href="./about.html" class="nav-link">About</a>
+            <a href="./contact.html" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Page -->
+    <div id="home">
+        <div class="hero-section">
+            <div class="input-grid">
+                <div class="input-group">
+                    <label>Enter Height (in cm)</label>
+                    <input type="number" id="heightInput" placeholder="Enter Height">
+                </div>
+                <div class="input-group">
+                    <label>Enter Weight (in kg)</label>
+                    <input type="number" id="weightInput" placeholder="Enter Weight">
+                </div>
+                <div class="input-group">
+                    <label>Enter Age</label>
+                    <input type="number" id="ageInput" placeholder="Enter Age">
+                </div>
+            </div>
+
+            <div class="select-grid">
+                <div class="input-group">
+                    <label>Choose Gender</label>
+                    <select id="genderSelect">
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label>Choose Activity Level</label>
+                    <select id="activitySelect">
+                        <option value="sedentary">Sedentary</option>
+                        <option value="light">Light</option>
+                        <option value="moderate">Moderate</option>
+                        <option value="active">Active</option>
+                        <option value="very-active">Very Active</option>
+                    </select>
+                </div>
+            </div>
+
+            <button class="generate-btn" onclick="generateMeals()">Generate Meals</button>
+        </div>
+
+        <div id="mealsContainer" class="meals-container" style="display: none;"></div>
+    </div>
+
+    <!-- Meal Detail Modal -->
+    <div id="mealModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <img id="modalImage" src="" alt="">
+                <button class="close-modal" onclick="closeModal()">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Copyright © 2023 All Rights Reserved.</p>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
